@@ -1,0 +1,5 @@
+[x] make the gauge bigger and the stats on the left smaller
+[x] add progress type (campaign, mission, task), progress name "fit force 2025"
+[] add labels at 0, 25, 40, 60, 75, 100
+[] add a press to complete button when a campaign is completed
+[] cleanup gauge code

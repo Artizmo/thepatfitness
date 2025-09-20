@@ -1,4 +1,4 @@
-import { Text, type TextStyle } from "react-native";
+import { Text } from "react-native";
 
 export default function Logo({ text }: { text: string }) {
   return (
