@@ -8,8 +8,8 @@ export default function TabLayout() {
     <Tabs
       screenOptions={{ headerShown: false }}
       tabBar={props => <TabBar {...props} />}
+      initialRouteName="main"
     >
-      <Tabs.Screen name="main" />
       <Tabs.Screen name="activity" options={{ title: "activity" }} />
       <Tabs.Screen name="meal" options={{ title: "meal" }} />
       <Tabs.Screen name="progress" options={{ title: "progress" }} />
