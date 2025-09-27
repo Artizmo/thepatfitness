@@ -11,7 +11,9 @@ export default function Layout() {
     "KeaniaOne-Regular": require("../assets/fonts/KeaniaOne-Regular.ttf"),
     "Quantico-Bold": require("../assets/fonts/Quantico-Bold.ttf"),
     "Quantico-Regular": require("../assets/fonts/Quantico-Regular.ttf"),
-    "PublicSans-Regular": require("../assets/fonts/PublicSans-Regular.ttf")
+    "PublicSans-Regular": require("../assets/fonts/PublicSans-Regular.ttf"),
+    "FuturaLT": require("../assets/fonts/FuturaLT.ttf"),
+    "FuturaLT-Bold": require("../assets/fonts/FuturaLT-Bold.ttf")
   });
   if (!fontsLoaded) return null;
 

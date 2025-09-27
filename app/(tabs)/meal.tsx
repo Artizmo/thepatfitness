@@ -1,18 +1,17 @@
 import { StyleSheet, Text, View } from "react-native";
+import PageHeader from "@/components/page-header";
+import PageFooter from "@/components/page-footer";
+
+const path = require("@/assets/images/meals2.png");
 
 export default function MealPage() {
   return (
-    <View style={styles.container}>
+    <>
+      <PageHeader image={path}>
+        <Text>some text inside the header</Text>
+      </PageHeader>
       <Text>Meal Page</Text>
-    </View>
+      <PageFooter />
+    </>
   );
 }
-
-const styles = StyleSheet.create({
-  container: {
-    backgroundColor: "#222",
-    flex: 1,
-    justifyContent: "center",
-    alignItems: "center"
-  }
-});

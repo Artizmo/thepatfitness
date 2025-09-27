@@ -92,9 +92,9 @@ function ProgressDetails() {
   )
 }
 
-function UserDashboard() {
+export function UserDashboard() {
   return (
-    <View style={{ backgroundColor: "#2f2b2270", height: 192, marginTop: 5, paddingHorizontal: 10, paddingVertical: 5, borderTopLeftRadius: 10, borderTopRightRadius: 10 }}>
+    <View style={{ backgroundColor: "#2f2b2270", height: 192, marginTop: 5, paddingHorizontal: 10, paddingVertical: 5, borderRadius: 10 }}>
       <UserBanner />
       <ProgressDetails />
     </View>
@@ -104,7 +104,7 @@ function UserDashboard() {
 export default function Dashboard() {
   return (
     <View style={{ }}>
-      <Image source={require('@/assets/images/background.png')} style={{ resizeMode: "cover", height: 260 }} />
+      <Image source={require('@/assets/images/background.png')} style={{ resizeMode: "cover", height: 272 }} />
       <View style={{
         paddingTop: 35,
         paddingHorizontal: 12,

@@ -74,7 +74,7 @@ export default function TabBar({ state, descriptors, navigation } : BottomTabBar
             />
             {options.tabBarBadge && !isFocused && (
               <View style={{
-                backgroundColor: "#BBFF00",
+                backgroundColor: "#D8FFA2",
                 width: 12,
                 height: 12,
                 marginLeft: 12,
