@@ -1,4 +1,4 @@
-import { Image, StyleSheet, Text, View } from "react-native";
+import { StyleSheet, Text, View } from "react-native";
 import Ionicons from "@expo/vector-icons/Ionicons";
 import MaterialIcons from '@expo/vector-icons/MaterialIcons';
 import MaterialCommunityIcons from '@expo/vector-icons/MaterialCommunityIcons';
@@ -9,12 +9,12 @@ function UserBanner() {
   return (
     <View style={{ display: "flex", flexDirection: "row", justifyContent: "space-between" }}>
       <View>
-        <Text style={{ color: "#FFF", fontSize: 12, fontFamily: "Quantico-Bold" }}>Brian Selvaggio</Text>
-        <Text style={{ color: "#CCC", fontSize: 10, fontWeight: "700", fontFamily: "Quantico-Regular", textTransform: "uppercase" }}>Journeyman III</Text>
+        <Text style={{ color: "#FFF", fontSize: 12, fontFamily: "FuturaLT-Bold" }}>Brian Selvaggio</Text>
+        <Text style={{ color: "#CCC", fontSize: 10, fontFamily: "FuturaLT-Bold", textTransform: "uppercase" }}>Journeyman III</Text>
       </View>
       <View>
-        <Text style={{ color: "#FFF", fontSize: 12, fontFamily: "Quantico-Bold", textAlign: "right"}}>Last Active</Text>
-        <Text style={{ color: "#CCC", fontSize: 10, fontWeight: "700", fontFamily: "Quantico-Regular", textTransform: "uppercase", textAlign: "right" }}>8/27/25 4:09pm</Text>
+        <Text style={{ color: "#FFF", fontSize: 12, fontFamily: "FuturaLT-Bold", textAlign: "right"}}>Last Active</Text>
+        <Text style={{ color: "#CCC", fontSize: 10, fontFamily: "FuturaLT-Bold", textTransform: "uppercase", textAlign: "right" }}>8/27/25 4:09pm</Text>
       </View>
     </View>
   )
@@ -22,7 +22,7 @@ function UserBanner() {
 
 function UserProgress() {
   return (
-    <View style={{ display: "flex" }}>
+    <View style={{ marginTop: 10, display: "flex" }}>
       <View style={{ display: "flex", flexDirection: "row", alignItems: "center" }}>
         <MaterialCommunityIcons style={{ marginRight: 6, transform: [{ rotate: '-45deg' }] }} name="shoe-sneaker" size={24} color="#D8FFA2" />
         <Text style={{ color: "#FFF", alignSelf: "baseline", textAlign: "left", fontSize: 24, fontFamily: "Quantico-Bold" }}>15,231</Text>
@@ -43,7 +43,7 @@ function UserProgress() {
 }
 
 function CampaignProgress() {
-  const progressPercent = 38;
+  const progressPercent = 87;
   const campaignName = "B&L Walk-a-thon 2026!";
 
   function getProgressLabel(progressLabel: number) {
@@ -94,7 +94,7 @@ function ProgressDetails() {
 
 export function UserDashboard() {
   return (
-    <View style={{ backgroundColor: "#2f2b2270", height: 192, marginTop: 5, paddingHorizontal: 10, paddingVertical: 5, borderRadius: 10 }}>
+    <View style={{ backgroundColor: "#22201B77", height: 192, marginTop: 5, paddingHorizontal: 10, paddingVertical: 5, borderRadius: 10 }}>
       <UserBanner />
       <ProgressDetails />
     </View>
@@ -104,7 +104,6 @@ export function UserDashboard() {
 export default function Dashboard() {
   return (
     <View style={{ }}>
-      <Image source={require('@/assets/images/background.png')} style={{ resizeMode: "cover", height: 272 }} />
       <View style={{
         paddingTop: 35,
         paddingHorizontal: 12,

@@ -11,7 +11,7 @@ export default function TabLayout() {
       initialRouteName="main"
     >
       <Tabs.Screen name="activity" options={{ title: "activity" }} />
-      <Tabs.Screen name="meal" options={{ title: "meal" }} />
+      <Tabs.Screen name="nutrition" options={{ title: "nutrition" }} />
       <Tabs.Screen name="progress" options={{ title: "progress" }} />
       <Tabs.Screen name="feed" options={{ title: "feed" }} />
       <Tabs.Screen name="profile" options={{ title: "profile", tabBarBadge: notifications }} />

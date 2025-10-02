@@ -4,9 +4,10 @@
 [] see about adding launch, grind, and homestretch labels to gauge
 [x] cleanup gauge code
 [] add a press to complete button when a campaign is completed to CampaignProgress component
-[-] make page layout for activity, meal, progress, feed, and profile
+[-] make page layout for activity, nutrition, progress, feed, and profile
+[] create a routes constant
 
-meal page
+nutrition page
 [] meal log section
   [] list meals
   [] show meal calories, carbs, protein, and fat

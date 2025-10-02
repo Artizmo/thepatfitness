@@ -22,7 +22,7 @@ const styles = StyleSheet.create({
     alignSelf: "center",
     top: 50,
     fontSize: 10,
-    fontFamily: "Quantico-Bold",
+    fontFamily: "FuturaLT-Bold",
     textAlign: "center",
     verticalAlign: "middle",
     textTransform: "uppercase"

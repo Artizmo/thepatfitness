@@ -1,4 +1,4 @@
-import React, { useEffect, useRef, type ReactElement } from "react";
+import { useEffect, useRef, type ReactElement } from "react";
 import { Animated, Easing } from "react-native";
 import Svg, { G, Path } from "react-native-svg"
 import GaugeLabel from "@/components/gauge/gauge-label";
@@ -6,11 +6,11 @@ import { getD3AngleScale, getD3Arc } from "@/components/gauge/d3-functions";
 
 type GaugePropsType = {
   value: number
-  label: string | React.ReactElement
+  label: string | ReactElement
   progressLabel: ReactElement
 }
 
-export default function GaugeMeter({ label, progressLabel, value }: GaugePropsType) {
+export default function Gauge({ label, progressLabel, value }: GaugePropsType) {
   const animatedValue = useRef(new Animated.Value(0)).current;
   const valueArcRef = useRef<any>(null);
   const backgroundSegments = [];

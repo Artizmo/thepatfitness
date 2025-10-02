@@ -8,7 +8,7 @@ type FeatherIconNames = "bar-chart-2" | "message-circle" | "coffee" | "user" | "
 const icons = {
   main: { name: "home", source: "feather" },
   activity: { name: "zap", source: "feather" },
-  meal: { name: "food-apple-outline", source: "material" },
+  nutrition: { name: "food-apple-outline", source: "material" },
   progress: { name: "bar-chart-2", source: "feather" },
   feed: { name: "message-circle", source: "feather" },
   profile: { name: "user", source: "feather" }
@@ -98,7 +98,7 @@ export default function TabBar({ state, descriptors, navigation } : BottomTabBar
 
 const styles = StyleSheet.create({
   tabBar: {
-    backgroundColor: "#2F2B22EE",
+    backgroundColor: "#22201BEE",
     paddingVertical: 10,
     paddingHorizontal: 10,
     marginHorizontal: 30,
