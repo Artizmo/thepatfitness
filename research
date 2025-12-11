@@ -1,0 +1,4 @@
+ Run build and run on phone
+ --------------------------
+ npx react-native run-android
+ npx react-native start
